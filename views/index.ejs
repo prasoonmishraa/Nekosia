@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Nekosia</title>
+    <link rel="stylesheet" href="/styles/main.css">
+  </head>
+  <body>
+    <div><h2><a href="/about">About</a></h2></div>
+    <h1 style="color: crimson;"><a href="/">Nekosia</a></h1>
+    <% categories.forEach(category => { %>
+    <a href="/<%= category %>">
+        <%= category.replace(/-/g, " ") %>
+    </a>
+      <% }) %>
+    <% if(locals.category) {%>
+        <h2><%= category %></h2>
+    <br /><br />
+
+    <img src="<%= picture %>" alt="CatGirl" />
+    <% }  %>
+           
+  </body>
+</html>

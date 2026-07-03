@@ -1,0 +1,102 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    color: #f8fafc;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* About link */
+div {
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+div a {
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+div a:hover {
+    color: white;
+}
+
+/* Logo */
+h1 {
+    margin-bottom: 30px;
+    font-size: 3rem;
+}
+
+h1 a {
+    text-decoration: none;
+    color: #ff4d6d;
+}
+
+h1 a:hover {
+    color: #ff758f;
+}
+
+/* Category heading */
+h2 {
+    margin: 30px 0 20px;
+    text-transform: capitalize;
+    color: #facc15;
+}
+
+/* Category buttons */
+a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 22px;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+/* Image */
+img {
+    margin-top: 20px;
+    max-width: 700px;
+    width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    a {
+        display: block;
+        width: 220px;
+        margin: 12px auto;
+    }
+
+    img {
+        width: 100%;
+    }
+}
